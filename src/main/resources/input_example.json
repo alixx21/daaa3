@@ -1,0 +1,98 @@
+{
+  "graphs": [
+    {
+      "id": 1,
+      "nodes": ["A", "B", "C", "D", "E"],
+      "edges": [
+        {"from": "A", "to": "B", "weight": 7},
+        {"from": "A", "to": "C", "weight": 5},
+        {"from": "B", "to": "C", "weight": 9},
+        {"from": "B", "to": "D", "weight": 4},
+        {"from": "C", "to": "D", "weight": 6},
+        {"from": "C", "to": "E", "weight": 2},
+        {"from": "D", "to": "E", "weight": 3}
+      ]
+    },
+    {
+      "id": 2,
+      "nodes": ["A", "B", "C", "D"],
+      "edges": [
+        {"from": "A", "to": "B", "weight": 3},
+        {"from": "A", "to": "C", "weight": 7},
+        {"from": "B", "to": "C", "weight": 4},
+        {"from": "B", "to": "D", "weight": 8},
+        {"from": "C", "to": "D", "weight": 5}
+      ]
+    },
+    {
+      "id": 3,
+      "nodes": ["A", "B", "C", "D", "E", "F", "G"],
+      "edges": [
+        {"from": "A", "to": "B", "weight": 2},
+        {"from": "B", "to": "C", "weight": 5},
+        {"from": "C", "to": "D", "weight": 6},
+        {"from": "D", "to": "E", "weight": 3},
+        {"from": "E", "to": "F", "weight": 4},
+        {"from": "F", "to": "G", "weight": 7},
+        {"from": "A", "to": "G", "weight": 9}
+      ]
+    },
+    {
+      "id": 4,
+      "nodes": ["A", "B", "C", "D", "E", "F"],
+      "edges": [
+        {"from": "A", "to": "B", "weight": 2},
+        {"from": "A", "to": "C", "weight": 6},
+        {"from": "B", "to": "C", "weight": 1},
+        {"from": "B", "to": "D", "weight": 3},
+        {"from": "C", "to": "E", "weight": 8},
+        {"from": "D", "to": "E", "weight": 5},
+        {"from": "E", "to": "F", "weight": 9},
+        {"from": "C", "to": "F", "weight": 10},
+        {"from": "A", "to": "F", "weight": 12}
+      ]
+    },
+    {
+      "id": 5,
+      "nodes": ["A", "B", "C", "D", "E"],
+      "edges": [
+        {"from": "A", "to": "B", "weight": 3},
+        {"from": "B", "to": "C", "weight": 1},
+        {"from": "C", "to": "D", "weight": 2},
+        {"from": "D", "to": "E", "weight": 7},
+        {"from": "A", "to": "E", "weight": 9},
+        {"from": "B", "to": "E", "weight": 6}
+      ]
+    },
+    {
+      "id": 6,
+      "nodes": ["A", "B", "C", "D", "E"],
+      "edges": [
+        {"from": "A", "to": "B", "weight": 15},
+        {"from": "A", "to": "C", "weight": 20},
+        {"from": "B", "to": "C", "weight": 5},
+        {"from": "B", "to": "D", "weight": 8},
+        {"from": "C", "to": "D", "weight": 12},
+        {"from": "C", "to": "E", "weight": 25},
+        {"from": "D", "to": "E", "weight": 10}
+      ]
+    },
+    {
+      "id": 7,
+      "nodes": ["A", "B", "C", "D", "E", "F", "G", "H", "I"],
+      "edges": [
+        {"from": "A", "to": "B", "weight": 2},
+        {"from": "B", "to": "C", "weight": 4},
+        {"from": "C", "to": "D", "weight": 3},
+        {"from": "D", "to": "E", "weight": 5},
+        {"from": "E", "to": "F", "weight": 6},
+        {"from": "F", "to": "G", "weight": 7},
+        {"from": "G", "to": "H", "weight": 8},
+        {"from": "H", "to": "I", "weight": 9},
+        {"from": "A", "to": "I", "weight": 15},
+        {"from": "C", "to": "G", "weight": 11},
+        {"from": "B", "to": "E", "weight": 10}
+      ]
+    }
+  ]
+}
